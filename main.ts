@@ -1,7 +1,11 @@
-// news-image-20261125 — "Wednesday 25 November 2026: the day in world news".
+// news-image-20261125 v2 — "Wednesday 25 November 2026: the day in world news".
 // The entry image is the front page beside this file (entry.png, 1024x1024),
 // drawn from 35 stories reported on Wednesday 25 November 2026: 11 featured
-// with original illustrations, a numbered world map, and an "also on" list.
+// with original illustrations, a numbered world map, and an "also on" list,
+// plus a "THE DAY IN UTC" timeline strip, a "DATE CHECK" box (stories left
+// out because they were first reported 24 Nov, and events not yet due), and a
+// verification tag on every story (CONFIRMED / OFFICIAL / REPORTED / CLAIM /
+// FORECAST / ONGOING).
 // This program copies it to the grader's output directory, verifying the
 // kit gates first: PNG, at most 1 MiB, at most 1024x1024. Node 22, standard
 // library only; a byte copy, so it is deterministic by construction.
